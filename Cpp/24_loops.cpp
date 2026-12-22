@@ -9,6 +9,14 @@ int main(){
     while(countdown>0){
         cout<<countdown<<" ";
         countdown--;
+        if(countdown == 2){
+            cout<<"Break statement encounter exiting the loop"<<endl;
+            break;
+        }
+        if(countdown == 3){
+            cout<<"Countinue statement encountered skipping this count"<<endl;
+            continue;
+        }
     }
     cout<<endl;
     cout<<"end of while loop"<<endl;
@@ -31,6 +39,25 @@ int main(){
     }
     cout<<endl;
     cout<<"exited for loop"<<endl;
+
+    // for each loop
+    int arr[] = {1,2,3,4,5};
+    cout<<"for each loop on array 1-5"<<endl;
+    for(int i : arr){
+        cout<<i<<" ";
+    }
+    cout<<endl;
+    cout<<"for each on string"<<endl;
+    string word = "hello";
+    for(char c : word){
+        cout<<c<<"-";
+    }
+    cout<<endl;
+    // string str = "hello how are you";
+    // for(string s:str){
+    //     cout<<s;
+    // }
+    cout<<endl;
 
     
     return 0;
