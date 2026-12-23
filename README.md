@@ -1,2 +1,4 @@
 # Programming
 #cpp
+#linux 
+#python
