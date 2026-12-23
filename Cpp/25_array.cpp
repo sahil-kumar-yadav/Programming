@@ -11,6 +11,8 @@ int main(){
     // we just define and insert elements later may be from user , i.e after compilation
     // then we need to define the size of array
     // need loop for accessing the content of array
+    cout<<"sizeof of arr1: "<<sizeof(arr1)<<endl; // 4byte x5 = 20
+    cout<<"sizeof of arr1: "<<(sizeof(arr1)/sizeof(arr1[0]))<<endl; // 4byte x5 = 20
     cout<<"size of arr1: "<<size(arr1)<<endl;
     for(int i = 0;i<=size(arr1)-1;i++){
         cout<<arr1[i]<<" ";
@@ -32,6 +34,16 @@ int main(){
         cout<<cars[i]<<" ";
     }
     cout<<endl;
+
+    // multidimensional array
+    int matrix[3][3] = {{1,2,3},{4,5,6},{7,8,9}};
+    cout<<"--- Multidimensional array---"<<endl;
+    for(int i = 0;i<size(matrix);i++){
+        for(int j = 0;j<size(matrix);j++){
+            cout<<matrix[i][j]<<" ";
+        }
+        cout<<endl;
+    }
 
     return 0;
 
