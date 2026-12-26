@@ -42,6 +42,7 @@ class Carclass{ // first Letter of class Name should be capital
 };
 
 // declaring class method outside the class
+// :: symbol is know as the scope resolution operator
 void Carclass::color(int i){
     cout<<i<<" car color is Blue"<<endl;
 }
